@@ -8,14 +8,13 @@
     content="Portfolio of Shlok Sinha, a Data Engineer specializing in Python, PySpark, SQL, Microsoft Fabric, and cloud-based data architectures.">
   <meta property="og:title" content="Shlok Sinha — Data Engineer">
   <meta property="og:description"
-    content="Nearly 2 years building cloud-based data architectures on Microsoft Fabric, Azure Synapse & Databricks. Open to new Data Engineering roles.">
-  <meta property="og:image" content="https://sinhashlok.github.io/portfolio/preview.png">
-  <meta name="twitter:image" content="https://sinhashlok.github.io/portfolio/preview.png">
+    content="2+ years building cloud-based data architectures on Microsoft Fabric, Azure Synapse & Databricks. Open to new Data Engineering roles.">
+  <meta property="og:image" content="https://sinhashlok.github.io/preview.png">
+  <meta name="twitter:image" content="https://sinhashlok.github.io/preview.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="preview.png">
   <meta name="twitter:title" content="Shlok Sinha — Data Engineer">
   <meta name="twitter:description"
-    content="Nearly 2 years building cloud-based data architectures on Microsoft Fabric, Azure Synapse & Databricks.">
+    content="2+ years building cloud-based data architectures on Microsoft Fabric, Azure Synapse & Databricks.">
   <title>Shlok Sinha — Data Engineer</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <style>
@@ -546,11 +545,21 @@
     }
 
     @media (max-width: 640px) {
-      nav {
-        padding: 0.9rem 1.2rem;
+      html {
+        scroll-padding-top: 100px;
       }
 
+      nav {
+        padding: 0.9rem 1.2rem;
+        flex-wrap: wrap;
+        row-gap: 0.5rem;
+      }
+
+      /* Links move to their own row so the logo and badge have room */
       .nav-links {
+        order: 1;
+        width: 100%;
+        justify-content: space-between;
         gap: 1rem;
         font-size: 13px;
       }
@@ -607,7 +616,7 @@
       <div class="hero-eyebrow fade-in">Data Engineer · Hyderabad, India</div>
       <h1 class="fade-in">Hi, I'm <span class="gradient-text">Shlok Sinha</span> —<br>I build pipelines<br>that actually
         scale.</h1>
-      <p class="hero-sub fade-in">Nearly 2 years designing cloud-based data architectures on Microsoft Fabric, Azure
+      <p class="hero-sub fade-in">2+ years designing cloud-based data architectures on Microsoft Fabric, Azure
         Synapse &amp; Databricks. I turn complex business data into clean, reliable, production-ready systems — and I
         love every step of it.</p>
       <div class="cta-row fade-in">
@@ -615,7 +624,7 @@
           onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Let's Connect</button>
         <button class="btn-ghost"
           onclick="document.getElementById('experience').scrollIntoView({behavior:'smooth'})">See My Work</button>
-        <a class="btn-resume" href="https://drive.google.com/file/d/1BCX1hrBgglVGrrUMVljTH_UDQMAxyR2T/view?usp=sharing"
+        <a class="btn-resume" href="https://drive.google.com/file/d/1E5uhQtx5MC64PxVviTaFiD2CNTFal_ht/view?usp=sharing"
           target="_blank" rel="noopener">
           <svg width="14" height="14" viewBox="0 0 16 16" fill="none" style="flex-shrink:0">
             <path d="M3 2h10a1 1 0 011 1v8a1 1 0 01-1 1H3a1 1 0 01-1-1V3a1 1 0 011-1z" stroke="#34d399"
@@ -641,17 +650,20 @@
         <div>
           <div class="about-text">
             <p>B.E. in Mechanical Engineering from BITS Pilani, Goa (7.7 CGPA) — yes, a mech engineer who went all-in on
-              data. I've spent nearly two years at Accordion India building enterprise-scale lakehouse solutions, and I
+              data. I've spent 2+ years at Accordion India building enterprise-scale lakehouse solutions, and I
               haven't looked back.</p>
             <p>Passionate about distributed computing, performance optimisation, and turning messy legacy systems into
               clean, medallion-architecture pipelines. Currently prepping hard for my next DE role.</p>
           </div>
           <div class="cert-row">
             <div class="cert-item">
+              <div class="cert-dot"></div>DP-700 Microsoft Fabric Data Engineer Associate
+            </div>
+            <div class="cert-item">
               <div class="cert-dot"></div>DP-600 Microsoft Fabric Analytics Engineer Associate
             </div>
             <div class="cert-item">
-              <div class="cert-dot"></div>Databricks Certified Data Engineer Associate
+              <div class="cert-dot"></div>Claude Certified Developer - Foundations
             </div>
           </div>
         </div>
@@ -672,6 +684,7 @@
             <span class="skill-chip">Power BI</span>
             <span class="skill-chip">Java</span>
             <span class="skill-chip">GitHub</span>
+            <span class="skill-chip">Postman</span>
           </div>
         </div>
       </div>
@@ -717,8 +730,9 @@
               deployments from dev to production.</li>
             <li>Migrated text-based storage to Delta Lake with incremental processing, cutting pipeline runtime by 78%
               (3 hrs → 40 min) and capacity utilisation by 88%.</li>
-            <li>Designed 10+ reporting SQL tables powering 8–10 Power BI dashboards; partnered with stakeholders to
-              translate Domo logic under an 8-week delivery window.</li>
+            <li>Designed 10+ reporting SQL tables powering 8–10 Power BI dashboards.</li>
+            <li>Partnered with stakeholders to translate Domo logic into SQL data models, building 20+ reporting tables
+              for those dashboards under an 8-week delivery window.</li>
             <li>Built proactive error monitoring for 50+ daily pipeline executions with real-time alerting to reduce
               downtime.</li>
             <li>Converted 20+ legacy SQL stored procedures into scalable Databricks PySpark/SQL notebooks.</li>
