@@ -73,6 +73,8 @@ h1,.section-title,h2{font-weight:600;line-height:1.055;letter-spacing:-.066em;ma
 @media(max-width:840px){.nav-tools{gap:10px}}
 @media(max-width:420px){.logo{font-size:1.15rem}.logo svg{width:24px;margin-right:5px}.nav-tools{gap:7px}.open-badge{gap:4px;font-size:.75rem}nav{width:94%;gap:10px}.theme-choice button{height:32px;width:32px}}
 @media(max-width:345px){.open-badge i{display:none}.logo svg{display:none}}
+.cert-arrow{margin-left:auto;padding-left:12px;color:var(--accent);transition:transform .2s}a.cert-item:hover .cert-arrow{transform:translate(2px,-2px)}
+@media(prefers-reduced-motion:reduce){a.cert-item:hover .cert-arrow{transform:none}}
 </style>
 </head>
 <body>
@@ -146,15 +148,22 @@ systemTheme.addEventListener?.('change', renderTheme);
               clean, medallion-architecture pipelines. Currently prepping hard for my next DE role.</p>
           </div>
           <div class="cert-row">
-            <div class="cert-item">
-              <div class="cert-dot"></div>DP-700 Microsoft Fabric Data Engineer Associate
-            </div>
-            <div class="cert-item">
-              <div class="cert-dot"></div>DP-600 Microsoft Fabric Analytics Engineer Associate
-            </div>
-            <div class="cert-item">
-              <div class="cert-dot"></div>Claude Certified Developer - Foundations
-            </div>
+            <a class="cert-item" href="https://learn.microsoft.com/en-us/users/shloksinha-5724/credentials/4b49c2d64d7ade5e"
+              target="_blank" rel="noopener">
+              <span class="cert-dot"></span>DP-700 Microsoft Fabric Data Engineer Associate<span class="cert-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="cert-item" href="https://learn.microsoft.com/en-us/users/shloksinha-5724/credentials/b0b1ab016d5d24d8"
+              target="_blank" rel="noopener">
+              <span class="cert-dot"></span>DP-600 Microsoft Fabric Analytics Engineer Associate<span class="cert-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="cert-item" href="https://credentials.databricks.com/9b37febd-03dd-4693-9490-58632e74d48e"
+              target="_blank" rel="noopener">
+              <span class="cert-dot"></span>Databricks Certified Data Engineer Associate<span class="cert-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="cert-item" href="https://www.credly.com/badges/94a4b6b4-0270-4925-b7f4-3ace4a137609"
+              target="_blank" rel="noopener">
+              <span class="cert-dot"></span>Claude Certified Developer - Foundations<span class="cert-arrow" aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
         <div>
@@ -171,6 +180,9 @@ systemTheme.addEventListener?.('change', renderTheme);
             <span class="skill-chip">CI/CD Automation</span>
             <span class="skill-chip">ETL / ELT</span>
             <span class="skill-chip">Data Modeling</span>
+            <span class="skill-chip">Data Warehousing</span>
+            <span class="skill-chip">Data Quality</span>
+            <span class="skill-chip">Pipeline Monitoring</span>
             <span class="skill-chip">Power BI</span>
             <span class="skill-chip">Java</span>
             <span class="skill-chip">GitHub</span>
@@ -214,21 +226,19 @@ systemTheme.addEventListener?.('change', renderTheme);
           <div class="tl-company">Accordion India · Hyderabad, Telangana</div>
           <div class="tl-period">Aug 2024 – Present</div>
           <ul class="tl-bullets">
-            <li>Led end-to-end Microsoft Fabric implementation integrating 5+ on-prem systems, 3+ APIs and SharePoint,
-              building 40+ ETL pipelines for seamless ingestion and transformation.</li>
-            <li>Automated CI/CD pipeline workflow in Microsoft Fabric via Azure DevOps — parameterised, zero-touch
-              deployments from dev to production.</li>
+            <li>Leading end-to-end Microsoft Fabric implementation, building 40+ ETL pipelines that integrate 5+
+              on-premises systems, 3+ APIs and SharePoint for enterprise data ingestion and transformation.</li>
+            <li>Modernized 20+ SQL stored procedures into scalable Databricks PySpark and SQL notebooks.</li>
             <li>Migrated text-based storage to Delta Lake with incremental processing, cutting pipeline runtime by 78%
-              (3 hrs → 40 min) and capacity utilisation by 88%.</li>
-            <li>Designed 10+ SQL reporting tables that encode complex business logic and feed Power BI dashboards
-              for business stakeholders.</li>
-            <li>Partnered with stakeholders to translate Domo reporting logic into SQL data models, building 20+
-              reporting tables for 8–10 Power BI dashboards and validating every metric in an 8-week delivery.</li>
-            <li>Built proactive error monitoring for 50+ daily pipeline executions with real-time alerting to reduce
-              downtime.</li>
-            <li>Converted 20+ legacy SQL stored procedures into scalable Databricks PySpark/SQL notebooks.</li>
-            <li>Orchestrated full ETL lifecycle: Bronze → Silver → Gold with automated notifications and CI/CD in Azure
-              DevOps.</li>
+              (3 hrs → 40 min).</li>
+            <li>Reduced capacity utilization by 88%, from 25% to 2–3%, through pipeline architecture optimization.</li>
+            <li>Automated parameterized, zero-touch dev-to-production deployments using Azure DevOps CI/CD.</li>
+            <li>Implemented Bronze → Silver → Gold processing layers in Microsoft Fabric with automated
+              notifications.</li>
+            <li>Built proactive monitoring and real-time alerts for 50+ daily pipeline executions.</li>
+            <li>Designed 10+ SQL reporting tables encoding complex business logic for Power BI dashboards.</li>
+            <li>Translated Domo reporting logic into SQL data models with business stakeholders, delivering 20+
+              reporting tables for 8–10 dashboards within eight weeks.</li>
           </ul>
           <div class="tl-tags">
             <span class="tl-tag">Microsoft Fabric</span>
@@ -248,9 +258,11 @@ systemTheme.addEventListener?.('change', renderTheme);
           <div class="tl-company">MBB Labs Private Limited · Bengaluru, Karnataka</div>
           <div class="tl-period">Jul 2023 – Dec 2023</div>
           <ul class="tl-bullets">
-            <li>Developed back-end features to automate PDF generation using dynamic HTML templates linked to database
+            <li>Built product features on a Java, React and Oracle SQL stack.</li>
+            <li>Developed backend features for PDF generation using dynamic HTML templates linked to database
               records.</li>
-            <li>Improved document upload and storage functionality, enhancing system efficiency and reliability.</li>
+            <li>Improved document upload and storage functionality, enhancing system efficiency, reliability and
+              performance.</li>
           </ul>
           <div class="tl-tags">
             <span class="tl-tag">Java</span>
@@ -317,7 +329,7 @@ systemTheme.addEventListener?.('change', renderTheme);
             LinkedIn</a>
           <a class="contact-link" href="https://github.com/sinhashlok" target="_blank" rel="noopener">&#9679;
             github/sinhashlok</a>
-          <a class="contact-link" href="https://leetcode.com/shlokjp" target="_blank" rel="noopener">&#9650;
+          <a class="contact-link" href="https://leetcode.com/u/shlokjp/" target="_blank" rel="noopener">&#9650;
             leetcode/shlokjp</a>
           <a class="contact-link" href="tel:+919205719376">&#9742; +91 92057 19376</a>
         </div>
